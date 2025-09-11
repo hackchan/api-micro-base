@@ -1,0 +1,34 @@
+# src/doc/permission.http
+@host = http://localhost
+@port = 3000
+@baseUrl = {{host}}:{{port}}/api/permissions
+
+### Crear permiso
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "name": "users.create",
+  "description": "Crear nuevos usuarios",
+  "category": "Users"
+}
+
+### Listar permisos
+GET {{baseUrl}}
+Content-Type: application/json
+
+### Obtener permiso por ID
+GET {{baseUrl}}/permission-id
+Content-Type: application/json
+
+### Actualizar permiso
+PATCH {{baseUrl}}/permission-id
+Content-Type: application/json
+
+{
+  "description": "Permiso para crear usuarios nuevos"
+}
+
+### Eliminar permiso
+DELETE {{baseUrl}}/permission-id
+Content-Type: application/json

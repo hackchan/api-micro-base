@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    //"lib": ["es2023"],          // Agrega "dom" si es frontend
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "module": "NodeNext" /*NodeNext*/,
+    "moduleResolution": "NodeNext",
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": "./src",
+    "paths": {
+      "@config/*": ["config/*"],
+      "@application/*": ["application/*"],
+      "@domain/*": ["domain/*"],
+      "@errors/*": ["errors/*"],
+      "@infrastructure/*": ["infrastructure/*"],
+      "@interfaces/*": ["interfaces/*"],
+      "@middlewares/*": ["middlewares/*"],
+      "@server/*": ["server/*"],
+      "@utils/*": ["utils/*"],
+      "@shared/*": ["shared/*"],
+      "@schemas/*": ["schemas/*"]
+    },
+    // Nuevas recomendaciones:
+    //  "incremental": true,
+    //  "declaration": true,
+    "sourceMap": true
+    //  "exactOptionalPropertyTypes": true,
+    //  "noUncheckedIndexedAccess": true,
+    //  "noImplicitOverride": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "**/*.test.ts"]
+}

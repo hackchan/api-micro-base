@@ -1,0 +1,37 @@
+@host = http://localhost
+@port = 3000
+@baseUrl = {{host}}:{{port}}/api/users
+
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "username": "hackchan41",
+  "email": "fabio@example41.com",
+  "password": "F62856far1981*",
+  "koko":"8182828",
+  "lastName": "Rojas",
+  "firstName": "Fabio"
+}
+
+### findall
+GET {{baseUrl}}
+Content-Type: application/json
+
+### findById
+GET {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
+Content-Type: application/json
+
+### update
+PATCH  {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
+Content-Type: application/json
+
+{
+    "firstName":"pepe2",
+    "lastName":"grillo2"
+
+}
+
+### delete
+DELETE {{baseUrl}}/users/1
+Content-Type: application/json

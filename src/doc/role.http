@@ -1,0 +1,42 @@
+@host = http://localhost
+@port = 3000
+@baseUrl = {{host}}:{{port}}/api/roles
+
+### Crear rol
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "name": "ADMIN",
+  "description": "Administrador con acceso total"
+}
+
+### Crear rol USER
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "name": "USER",
+  "description": "Usuario estándar con permisos limitados"
+}
+
+### Listar roles
+GET {{baseUrl}}
+Content-Type: application/json
+
+### Obtener rol por ID
+GET {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
+Content-Type: application/json
+
+### Actualizar rol
+PATCH {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
+Content-Type: application/json
+
+{
+  "name": "SUPER_ADMIN",
+  "description": "Administrador con permisos extendidos"
+}
+
+### Eliminar rol
+DELETE {{baseUrl}}/A1B4F5D8-DC55-4C43-B30D-750391FC2ACE
+Content-Type: application/json
