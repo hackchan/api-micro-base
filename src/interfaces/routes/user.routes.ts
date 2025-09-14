@@ -5,6 +5,7 @@ import {
   createUserSchema,
   updateUserSchema,
   userIdParamSchema,
+  addRolesSchema,
 } from "@schemas/users/user.schema";
 
 const router = Router();
@@ -27,6 +28,20 @@ router.delete(
   "/:id",
   validateSchema(userIdParamSchema, "params"),
   controller.remove
+);
+
+router.post(
+  "/:id/roles",
+  validateSchema(userIdParamSchema, "params"),
+  validateSchema(addRolesSchema, "body"),
+  controller.addRoles
+);
+
+router.delete(
+  "/:id/roles",
+  validateSchema(userIdParamSchema, "params"),
+  validateSchema(addRolesSchema, "body"),
+  controller.removeRoles
 );
 
 export default router;

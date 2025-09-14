@@ -31,6 +31,10 @@ export const userResponseSchema = z.object({
   lastLoginAt: z.coerce.date().optional(),
 });
 
+export const addRolesSchema = z.object({
+  roleIds: z.array(uuidSchema).min(1, "Debe especificar al menos un rol"),
+});
+
 export const userIdParamSchema = z.object({
   id: uuidSchema, // ✅ aquí sí funciona correctamente
 });

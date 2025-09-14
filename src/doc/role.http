@@ -29,14 +29,35 @@ GET {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
 Content-Type: application/json
 
 ### Actualizar rol
-PATCH {{baseUrl}}/1FF999A1-0364-42F2-B87C-013B421EA2AA
+PATCH {{baseUrl}}/6298CCE3-4818-4A55-BB3F-C99DD22A0CD6
 Content-Type: application/json
 
 {
-  "name": "SUPER_ADMIN",
-  "description": "Administrador con permisos extendidos"
+  
+  "casa": "USERSILLO2"
+
 }
 
 ### Eliminar rol
 DELETE {{baseUrl}}/A1B4F5D8-DC55-4C43-B30D-750391FC2ACE
 Content-Type: application/json
+
+### 7. Agregar permiso a rol (necesitas IDs reales)
+POST {{baseUrl}}/BF33E6B5-1D1A-4154-84DC-B6AC29BE4D6B/permissions/665C874F-FF73-41A0-86B0-6DD44FDD0897
+Content-Type: application/json
+
+### 8. Remover permiso de rol (necesitas IDs reales)
+DELETE {{baseUrl}}/BF33E6B5-1D1A-4154-84DC-B6AC29BE4D6B/permissions/665C874F-FF73-41A0-86B0-6DD44FDD0897
+Content-Type: application/json
+
+### 9. Establecer permisos a rol (reemplaza con IDs reales)
+PUT {{baseUrl}}/6298CCE3-4818-4A55-BB3F-C99DD22A0CD6/permissions
+Content-Type: application/json
+
+{
+  "permissionIds": [
+    "550e8400-e29b-41d4-a716-446655440000",
+    "550e8400-e29b-41d4-a716-446655440001",
+    "550e8400-e29b-41d4-a716-446655440002"
+  ]
+}

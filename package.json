@@ -1,5 +1,5 @@
 {
-  "name": "api-micro-auth",
+  "name": "api-micro-base",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {

@@ -35,3 +35,19 @@ Content-Type: application/json
 ### delete
 DELETE {{baseUrl}}/users/1
 Content-Type: application/json
+
+### Agregar roles a un usuario
+POST http://localhost:3000/api/users/:userId/roles
+Content-Type: application/json
+
+{
+  "roleIds": ["role-uuid-1", "role-uuid-2"]
+}
+
+### Remover roles de un usuario
+DELETE http://localhost:3000/api/users/:userId/roles
+Content-Type: application/json
+
+{
+  "roleIds": ["role-uuid-1", "role-uuid-2"]
+}

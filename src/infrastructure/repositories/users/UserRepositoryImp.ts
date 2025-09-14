@@ -30,7 +30,11 @@ export class UserRepositoryImpl implements IUserRepository {
   // }
 
   async findById(id: string): Promise<User | null> {
-    const userEntity = await this.repo.findOne({ where: { id } });
+    const userEntity = await this.repo.findOne({
+      where: { id },
+      relations: ["roles"],
+    });
+    console.log("userEntity:", userEntity);
     return userEntity ? UserMapper.toDomain(userEntity) : null;
   }
 

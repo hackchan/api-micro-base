@@ -8,8 +8,8 @@ POST {{baseUrl}}
 Content-Type: application/json
 
 {
-  "name": "users.create",
-  "description": "Crear nuevos usuarios",
+  "name": "users.create2",
+  "description": "Crear nuevos usuarios2",
   "category": "Users"
 }
 
@@ -18,11 +18,11 @@ GET {{baseUrl}}
 Content-Type: application/json
 
 ### Obtener permiso por ID
-GET {{baseUrl}}/permission-id
+GET {{baseUrl}}/D39939A3-2E99-4B3F-8664-4E86F91D149E
 Content-Type: application/json
 
 ### Actualizar permiso
-PATCH {{baseUrl}}/permission-id
+PATCH {{baseUrl}}/D39939A3-2E99-4B3F-8664-4E86F91D149E
 Content-Type: application/json
 
 {
@@ -30,5 +30,5 @@ Content-Type: application/json
 }
 
 ### Eliminar permiso
-DELETE {{baseUrl}}/permission-id
+DELETE {{baseUrl}}/E02F65E6-EE0A-408E-B4D5-2BEA73728B5D
 Content-Type: application/json

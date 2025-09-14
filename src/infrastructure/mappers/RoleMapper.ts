@@ -41,16 +41,16 @@ export class RoleMapper {
   /**
    * De Domain → DTO (lo que devuelves al cliente)
    */
-  // static toDTO(role: Role): RoleDTO {
-  //   return {
-  //     id: role.id,
-  //     name: role.name,
-  //     description: role.description,
-  //     permissions: role.permissions,
+  static toDTO(role: Role): RoleDTO {
+    return {
+      id: role.id,
+      name: role.name,
+      description: role.description,
+      permissions: role.permissions,
 
-  //     // permissions: (role.permissions || []).map((permission) => permission.id),
-  //   };
-  // }
+      // permissions: (role.permissions || []).map((permission) => permission.id),
+    };
+  }
 
   /**
    * De Domain → DTO simplificado (solo info básica)
